@@ -1,0 +1,32 @@
+{
+  "name": "dest_0",
+  "version": "1.0.0",
+  "dependencies": {
+    "@sap-cloud-sdk/connectivity": "^4.6.0",
+    "@sap-cloud-sdk/http-client": "^4.6.0",
+    "@sap-cloud-sdk/resilience": "^4.6.0",
+    "@sap/cds": "^9",
+    "@sap/xssec": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2",
+    "@sap/cds-dk": "^9"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": true,
+  "cds": {
+    "requires": {
+      "cordenates": {
+        "kind": "odata-v2",
+        "credentials": {
+          "destination": "Desti_new"
+        }
+      },
+      "[production]": {
+        "auth": "mocked"
+      }
+    }
+  }
+}

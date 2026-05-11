@@ -1,0 +1,26 @@
+{
+  "name": "New_01",
+  "version": "1.0.0",
+  "dependencies": {
+    "@sap/cds": "^9"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2",
+    "cds-plugin-ui5": "^0.13.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-demo01": "cds watch --open ns.demo01/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-ordermanagement": "cds watch --open ordermanagement/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-ordermanagements": "cds watch --open ns.ordermanagements/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "private": true,
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/demo01",
+    "app/ordermanagement",
+    "app/ordermanagements"
+  ]
+}

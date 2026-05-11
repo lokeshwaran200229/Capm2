@@ -1,0 +1,4 @@
+ID,Order_Item,Status,Shoes_Shop_ID,Order_price
+O1,Nike_Shoes,Approved,S1,1002000
+O2,Clasic_BAT,Pending,S2,120000
+O3,KF,DECLINED,S3,500000
